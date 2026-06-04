@@ -12,9 +12,9 @@
 	"dependencies": {
 		"array.prototype.flat": "^1.2.4",
 		"core-js": "^3.21.1",
-		"element-plus": "^2.3.9",
-		"lodash": "^4.17.21",
-		"lodash-es": "^4.17.21",
+		"element-plus": "^2.11.1",
+		"lodash": "^4.18.1",
+		"lodash-es": "^4.18.1",
 		"mitt": "^3.0.1",
 		"vue": "^3.3.4"
 	},
